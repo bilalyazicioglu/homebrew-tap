@@ -1,24 +1,24 @@
 class Tincan < Formula
   desc "Serverless peer-to-peer voice and text chat for your terminal"
   homepage "https://tincan.rs"
-  version "0.4.1"
+  version "0.4.2"
   license "MIT"
 
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/bilalyazicioglu/tincan-cli/releases/download/v0.4.1/tincan-aarch64-apple-darwin.tar.gz"
-    sha256 "720c659ac094474dab1e3f92add56e6b73bb3791b63e4f2b057e3712ff6805c0"
+    url "https://github.com/bilalyazicioglu/tincan-cli/releases/download/v0.4.2/tincan-aarch64-apple-darwin.tar.gz"
+    sha256 "f0745ec8a946b6dbf0bac6453409effa11a9996a16d3b2dbbe1872d4e0ed1a7a"
   elsif OS.mac? && Hardware::CPU.intel?
-    url "https://github.com/bilalyazicioglu/tincan-cli/releases/download/v0.4.1/tincan-x86_64-apple-darwin.tar.gz"
-    sha256 "9df3d0ba4ef0088c807e1abfba9035ce0fad8de7a917aa87531f84aab4257aa8"
+    url "https://github.com/bilalyazicioglu/tincan-cli/releases/download/v0.4.2/tincan-x86_64-apple-darwin.tar.gz"
+    sha256 "02f362bb9527ec12ef625b7efeef77a7e783b6d8616a77e1af1a24528696f65d"
   elsif OS.linux? && Hardware::CPU.intel?
-    url "https://github.com/bilalyazicioglu/tincan-cli/releases/download/v0.4.1/tincan-x86_64-unknown-linux-gnu.tar.gz"
-    sha256 "7eeba50bd0aedb9461436c40e5e306916e6a4e092f9ceb34eb91649aad3c8049"
+    url "https://github.com/bilalyazicioglu/tincan-cli/releases/download/v0.4.2/tincan-x86_64-unknown-linux-gnu.tar.gz"
+    sha256 "8c7777b62f8ea72b387aaf16f27689ee1dbff51b94bb3d5a4de15b50935aea2b"
   elsif OS.linux? && Hardware::CPU.arm?
-    url "https://github.com/bilalyazicioglu/tincan-cli/releases/download/v0.4.1/tincan-aarch64-unknown-linux-gnu.tar.gz"
-    sha256 "473cf91c8e7df643d929c054bd00e1509ed6d3b1f89a18c32929ce9cd7675ac8"
+    url "https://github.com/bilalyazicioglu/tincan-cli/releases/download/v0.4.2/tincan-aarch64-unknown-linux-gnu.tar.gz"
+    sha256 "10720d444e65447c11119b82ade7aeb14d12aa2396e7e94437301ae231905bde"
   else
-    url "https://github.com/bilalyazicioglu/tincan-cli/archive/refs/tags/v0.4.1.tar.gz"
-    sha256 "65b04d123d474a157ee881ab24d54b22c874790a481366d2ba1229b9d20e90b3"
+    url "https://github.com/bilalyazicioglu/tincan-cli/archive/refs/tags/v0.4.2.tar.gz"
+    sha256 "d36aad0f4a4c5c2126dd3ac76caf14706e5381a2138757ec17f2d059979d31f3"
   end
 
   def install
